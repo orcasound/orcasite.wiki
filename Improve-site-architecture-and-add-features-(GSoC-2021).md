@@ -8,7 +8,7 @@
 
 ### Pull requests:-
 
-**PR #59** (https://github.com/orcasound/orcasite/pulls)
+**PR #59** (https://github.com/orcasound/orcasite/pulls/59)
 - Update seeds file for creating dummy records for detections and candidates so that the admin dashboard doesn’t remain empty when setting up a new project.
 
 **PR #60** (https://github.com/orcasound/orcasite/pull/60)
