@@ -16,16 +16,18 @@ Welcome to the orcasite wiki!
 ## 2018: development of an Elixir/Phoenix web app (v1)
 
 * Design for mobile only
+* Development led by Skander Mzali and Paul Cretu
 
 ## 2019: improved design for desktop web app (v2)
 
 * Improved desktop UI
+* Development led by Mike Castor
 * Added "I hear something interesting button" for increased community scientist interaction
 * Added admin UI for review of human detections
 
 ## 2020: design for mobile + desktop web app (v3)
 
-* Team effort from all-volunteer UX/design group
+* Team effort from all-volunteer UX/design group, led by Brendan Thatcher
 * Discussion of how to blend **live.orcasound.net** and content/blog at **orcasound.net**
 
 ## 2021: development of v3
