@@ -5,7 +5,7 @@
 ***
 ## Building Orcasound New content Website
 ### Details
-  Orcasound is an organization that allows users to listen live for Orcas. My goal for this GSoC was to build their new content site using next.js which is currently hosted on WordPress. Since Orcasound is an open-source organization contributing to the content page was pretty limited and by migrating technologies it can become more open-source while becoming more UX friendly.
+  Orcasound is an organization that allows users to listen live for Orcas. My goal for this GSoC was to build their new content site using next.js which is currently hosted on WordPress. Since Orcasound is an open-source organization contributing to the content page was pretty limited and by migrating technologies it can become more open-source while becoming more UX friendly. 
 
 #### Key Deliverables
  * Front End application in the form of a website with a simple user interface for the users to interact with and get involved.
@@ -33,7 +33,7 @@
  * Chose Netlify for deployment and as a CMS.(https://deploy-preview-7--orcahome.netlify.app/)
  * The previous Branch called v3-redesign got merged into the Master Branch(https://github.com/orcasound/orcahome)
  *  Started working on a New Page developed by the UX team the Donate Page.
- *  Blog post for phase 3 ()  
+  
 
 #### Meetings 
  Office hours are scheduled every Tuesday at 11:00- 12:00 pm and 12:30 to 1:30( GSoC and UX meeting respectively) pm and every Wednesday at 12:00 - 1 pm and 1 pm-2 pm(  Standup meeting and GSoC mentor meeting respectively)
