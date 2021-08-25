@@ -5,7 +5,7 @@
 ***
 ## Building Orcasound New content Website
 ### Details
-  Orcasound is an organization that allows users to listen live for Orcas. My goal for this GSoC was to build their new content site using next.js which is currently hosted on WordPress. Since Orcasound is an open-source organization contributing to the content page was pretty limited and by migrating technologies it can become more open-source while becoming more UX friendly. 
+  Orcasound is an organization that allows users to listen live for Orcas. My goal for this [Google Summer of Code](https://summerofcode.withgoogle.com/) (GSoC) was to build their new content site using next.js. (Most Orcasound content is currently hosted on a stand-alone WordPress installation). Since Orcasound is an open source organization, contributing to the content page was pretty limited and by migrating technologies it can become more open source while becoming more UX-friendly. 
 
 #### Key Deliverables
  * Front End application in the form of a website with a simple user interface for the users to interact with and get involved.
@@ -19,7 +19,7 @@
  *  Set up Next.JS and begin building on it.
  * Set up a repo on GitHub for Orcahome.
  * Set up a branch on Github and added initial pages (https://github.com/imacchiavello/orcahome/commit/6c9a7001f4595b622d98014fd5dac6fea573269d)
- * Blog post for phase 1(https://www.orcasound.net/2021/08/05/using-next-js-to-build-orcasound-content-site/)
+ * [Blog post for phase 1](https://www.orcasound.net/2021/08/05/using-next-js-to-build-orcasound-content-site/)
 
 #### Phase 2
  * Finish Working on the Home, About, Get Involved, and Learn Page
@@ -38,18 +38,18 @@
   
 
 #### Meetings 
- Office hours are scheduled every Tuesday at 11:00- 12:00 pm and 12:30 to 1:30( GSoC and UX meeting respectively) pm and every Wednesday at 12:00 - 1 pm and 1 pm-2 pm(  Standup meeting and GSoC mentor meeting respectively)
+Office hours are scheduled every Tuesday at 11:00- 12:00 pm and 12:30 to 1:30( GSoC and UX meeting respectively) pm and every Wednesday at 12:00 - 1 pm and 1 pm-2 pm(  Standup meeting and GSoC mentor meeting respectively)
 
 #### Organization & Mentors
 [Orcasound](https://github.com/orcasound)
-Scott Veirs.
-Paul Cretu.
-Brendan Thatcher.
-Ty C.
+* Scott Veirs.
+* Paul Cretu.
+* Brendan Thatcher.
+* Ty C.
 
 #### Getting the Code 
 
- The  Orcahome site was created from scratch during GSoC and can be found on https://github.com/orcasound/orcahome  
+ The  Orcahome site was created from scratch during GSoC and can be found on [https://github.com/orcasound/orcahome](https://github.com/orcasound/orcahome)
 
 
 
