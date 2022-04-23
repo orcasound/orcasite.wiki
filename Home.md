@@ -42,11 +42,9 @@ The current [live site](https://live.orcasound.net) is in the v2-ui branch. The 
 
 For v3, I'm planning on completely separating the frontend and backend, so I won't be using the assets folder anymore. Instead I made a folder called /ui where the new Next.js project is (link [here](https://github.com/orcasound/orcasite/tree/master/ui)). Eventually I want to move everything around and just have two top level folders when you open the repo: /ui and /api. I think that will help people hop in a lot more easily, without being scared away by the backend code.
 
-### Google Summer of Code student contributions
+# Google Summer of Code student contributions
 
 * [Dhananjay Purohit: Improved architecture and added features](https://github.com/orcasound/orcasite/wiki/Improve-site-architecture-and-add-features-(GSoC-2021))
 * [Isabella Macchiavello: static content generation](https://github.com/orcasound/orcasite/wiki/Building-Orcasound-Content-Site-for-GSoC-2021)
 
-### Architectural and framework strategy (Paul Cretu, lead)
-
-### Hackathon progress
+# Architectural and framework strategy (Paul Cretu, lead)
