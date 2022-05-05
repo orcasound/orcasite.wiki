@@ -1,0 +1,35 @@
+# How-to guides for Orcasite administration
+
+Orcasite is deployed (as of late 2018) via the Heroku Git (use heroku CLI = command line interface). Each Heroku app (for live, beta, and dev.orcasound.net) has a distinct Postgres database and host URL. 
+
+## How-to: add a node (in a live network)
+
+Each hydrophone location is a node in the physical network. Within a deployed version of orcasite, the node represented by a row in the `feeds` table. That table is part of this Postgres database scheme (as of 2022):
+
+<img width="299" alt="Orcasite-Postgres-scheme" src="https://user-images.githubusercontent.com/14044595/167025844-7e39304f-775c-4904-b455-572e18f9e12a.png">
+
+For example, the `feeds` table as of 5/5/2022 (with three hydrophone locations in Washington State) looks like this:
+
+<img width="1119" alt="Orcasite-Postgres-feed-dump" src="https://user-images.githubusercontent.com/14044595/167026164-2025e8f4-16db-47b6-b0aa-ef4b227e8a4e.png">
+
+Here's a description of the 7 fields in the `feeds` table:
+
+1. `id` = a unique index associated with this row in the table
+2. `name` = A human readable description of the location. In v2 this text string is used to populate the drop-down feed list.
+3. `node_name` = a string with format `device_location_name` that uniquely identifies the location within the S3 buckets used to store audio data from this location. Note that `rpi` stands for Raspberry Pi, the device type currently running at each Orcasound location. Sometimes node_name is also used to organize other content for the node, like text and images in the `orcasite` S3 bucket used within each feed page of the v2 UI.
+4. `slug` = a string used at the end of `live.orcasound.net` or `beta.orcasound.net` to complete the URL of a given feed page, e.g. `https://live.orcasound.net/orcasound-lab`
+5. `inserted_at` = a timestamp when the row was created
+6. `updated_at` = a timestamp when the row was updated most recently
+7. `location_point` = the latitude and longitude of the node location, encoded in [Well Known Binary](https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry) format
+
+So, as an example, to add a new node at Sunset Bay (between Mukilteo and Edmonds in Puget Sound), you will need the following fields and values:
+
+* `name` = Sunset Bay
+* `node_name` = rpi_sunset_bay
+* `slug` = sunset-bay
+* `location_point` = 01010000009b50246fb7ee474073f757355f955ec0 (based entering the Well Known Text = WKT `POINT(47.86497296593844 -122.33393605795372)` into this [handy WKB-point converter site](https://rodic.fr/blog/online-conversion-between-geometric-formats/)
+
+
+
+
+
