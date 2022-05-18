@@ -1,10 +1,10 @@
 # How-to guides for Orcasite administration
 
-Orcasite is deployed (as of late 2018) via the Heroku Git (use heroku CLI = command line interface). Each Heroku app (for live, beta, and dev.orcasound.net) has a distinct Postgres database and host URL. 
+Orcasite is deployed (as of late 2018) via the Heroku Git (use heroku CLI = command line interface). Each Heroku app (for live, beta, and dev.orcasound.net) has a distinct Postgres database and host URL.
 
 ## How-to: add a node (in a live network)
 
-Each hydrophone location is a node in the physical network. Within a deployed version of orcasite, the node represented by a row in the `feeds` table. That table is part of this Postgres database scheme (as of 2022):
+Each hydrophone location is a node in the physical network. Within a deployed version of orcasite, the node represented by a row in the `feeds` table. That table is part of this Postgres database schema (as of 2022):
 
 <img width="299" alt="Orcasite-Postgres-scheme" src="https://user-images.githubusercontent.com/14044595/167025844-7e39304f-775c-4904-b455-572e18f9e12a.png">
 
@@ -30,6 +30,37 @@ So, as an example, to add a new node at Sunset Bay (between Mukilteo and Edmonds
 * `location_point` = 01010000009b50246fb7ee474073f757355f955ec0 (based entering the Well Known Text = WKT `POINT(47.86497296593844 -122.33393605795372)` into this [handy WKB-point converter site](https://rodic.fr/blog/online-conversion-between-geometric-formats/)
 
 
+### Adding a new feed manually
 
+Currently (May 2022), the only way to add a new feed is by manually connecting to the running app. First, you need to have installed the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli). After logging in with the CLI, you can connect to the Elixir interactive shell (IEx) by running:
 
+```
+heroku run POOL_SIZE=2 iex -S mix -a orcasite
+```
 
+In this case we're connecting directly to the production app (orcasite) but we could easily connect to another app (e.g. orcasite-beta):
+
+```
+heroku run POOL_SIZE=2 iex -S mix -a orcasite-beta
+```
+
+Once IEx is up and running you should see something like this
+
+<img width="560" alt="image" src="https://user-images.githubusercontent.com/1069628/168954420-1adf7547-c2b7-497d-9baa-96e0a149e5e7.png">
+
+From here, we'll use [Ecto](https://hexdocs.pm/ecto/Ecto.html) to directly make changes to the database (be careful!). Entering the following will create a new entry in the database for the Sunset Bay hydrophone.
+
+```elixir
+alias Orcasite.Repo
+alias Orcasite.Radio.Feed
+
+feed = %Feed{
+  location_point: Geo.WKT.decode!("SRID=4326;POINT(47.86497296593844 -122.33393605795372)"),
+  name: "Sunset Bay",
+  node_name: "rpi_sunset_bay",
+  slug: "sunset-bay"
+}
+Repo.insert!(feed)
+```
+
+We're done! The new feed should show up in the database and on the site. Don't forget to update S3 bucket with the HTML content and images, and of course, make sure the node is streaming to the `streaming-orcasound-net` bucket.
