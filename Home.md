@@ -15,8 +15,9 @@ Welcome to the orcasite wiki!
 
 ## 2018: development of an Elixir/Phoenix web app (v1)
 
-* Design for mobile only
+* Design for mobile only (contributed by Erin in a hackathon)
 * Development led by Skander Mzali and Paul Cretu
+* Initiation of companion [orcanode repo](https://github.com/orcasound/orcanode) and strategic decision to optimize playback via ffmpeg-generated HLS segments for lossy streaming and FLAC for a lossless archive (reserving right to later/also explore DASH, and eventually FLAC in DASH)
 
 ## 2019: improved design for desktop web app (v2)
 
@@ -34,7 +35,7 @@ Welcome to the orcasite wiki!
 
 A concerted effort in 2021 included a new architecture for Orcasound, a transition to the Next.js framework, transfer of content from Wordpress site to static generation of content, and a suite of new features and APIs.
 
-## 2022: launch of v3, + transition from versions to agile enhancement via individual features
+## 2022: beta launch of v3, + transition from versions to agile enhancement via individual features
 
 * 4/22/22 update (lead dev Paul on Slack): 
 
