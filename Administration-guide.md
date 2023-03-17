@@ -68,7 +68,7 @@ sunset-bay
 0101000020E61000009B50246FB7EE474073F757355F955EC0
 ```
 
-The translated longitudes and latitudes are:
+The translated latitudes and longitudes for each feed/node are:
 * 47.606210 -122.332070 | Orcasound Lab
 * 48.208900 -122.362810 | Bush Point
 * 48.135743 -122.760614 | Port Townsend
