@@ -4,6 +4,8 @@ Orcasite is deployed (as of late 2018) via the Heroku Git (use heroku CLI = comm
 
 ## How-to: add a node (in a live network)
 
+### Overview
+
 Each hydrophone location is a node in the physical network. Within a deployed version of orcasite, the node represented by a row in the `feeds` table. That table is part of this Postgres database schema (as of 2022):
 
 <img width="299" alt="Orcasite-Postgres-scheme" src="https://user-images.githubusercontent.com/14044595/167025844-7e39304f-775c-4904-b455-572e18f9e12a.png">
@@ -28,6 +30,44 @@ So, as an example, to add a new node at Sunset Bay (between Mukilteo and Edmonds
 * `node_name` = rpi_sunset_bay
 * `slug` = sunset-bay
 * `location_point` = 01010000009b50246fb7ee474073f757355f955ec0 (based entering the Well Known Text = WKT `POINT(47.86497296593844 -122.33393605795372)` into this [handy WKB-point converter site](https://rodic.fr/blog/online-conversion-between-geometric-formats/)
+
+### Current feed table values
+***Last update 3/17/2023*** (via this [Heroku Postgres data clip](https://data.heroku.com/dataclips/xtppiypnmhhqaukwvoxlwxvmahfq))
+
+```
+1
+Orcasound Lab (Haro Strait)
+rpi_orcasound_lab
+orcasound-lab
+2018-10-04 18:00:25.226009
+2018-10-06 05:40:00.03497
+0101000020E61000000B410E4A98CD4740E57E87A240955EC0
+
+2
+Bush Point
+rpi_bush_point
+bush-point
+2018-10-10 22:59:52.629935
+2018-10-11 00:22:33.49018
+0101000020E61000003411363CBD1A48405A2A6F4738975EC0
+
+35
+Port Townsend
+rpi_port_townsend
+port-townsend
+2019-07-11 21:31:02
+2019-07-11 21:31:02
+0101000020E610000099D4D006601148404EB857E6ADB05EC0
+
+36
+Sunset Bay
+rpi_sunset_bay
+sunset-bay
+2022-10-07 18:51:17
+2022-10-07 18:51:17
+0101000020E61000009B50246FB7EE474073F757355F955EC0
+```
+
 
 
 ### Adding a new feed manually
