@@ -74,6 +74,10 @@ The translated latitudes and longitudes for each feed/node are:
 * 48.135743 -122.760614 | Port Townsend
 * 47.864973 -122.333936 | Sunset Bay
 
+Lat/Lon pairs for new nodes to be added to the dynamic map in v3 of the live-listening app:
+* 48.591294 -123.058779 | North San Juan Channel
+* | Point Robinson
+
 
 ### Adding a new feed manually
 
