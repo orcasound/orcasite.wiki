@@ -113,3 +113,9 @@ Repo.insert!(feed)
 ```
 
 We're done! The new feed should show up in the database and on the site. Don't forget to update S3 bucket with the HTML content and images, and of course, make sure the node is streaming to the `streaming-orcasound-net` bucket.
+
+## How-to: send an email to subscribers (as of 2023, post-MailChimp)
+
+One mjml editor: ([https://mjml.io/try-it-live](https://mjml.io/try-it-live)) and some other options as well (desktop app, vs code extension).
+
+Another mjml wysiwyg editor: [https://grapesjs.com/demo-mjml.html](https://grapesjs.com/demo-mjml.html)
