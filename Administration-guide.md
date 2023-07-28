@@ -29,7 +29,7 @@ So, as an example, to add a new node at Sunset Bay (between Mukilteo and Edmonds
 * `name` = Sunset Bay
 * `node_name` = rpi_sunset_bay
 * `slug` = sunset-bay
-* `location_point` = 01010000009b50246fb7ee474073f757355f955ec0 (based entering the Well Known Text = WKT `POINT(47.86497296593844 -122.33393605795372)` into this [handy WKB-point converter site](https://rodic.fr/blog/online-conversion-between-geometric-formats/)
+* `location_point` = 010100000073f757355f955ec09b50246fb7ee4740 (based entering the Well Known Text = WKT `POINT(-122.33393605795372 47.86497296593844)` into this [handy WKB-point converter site](https://rodic.fr/blog/online-conversion-between-geometric-formats/)
 
 ### Current feed table values
 ***Last update 3/17/2023*** (via this [Heroku Postgres data clip](https://data.heroku.com/dataclips/xtppiypnmhhqaukwvoxlwxvmahfq))
@@ -104,7 +104,7 @@ alias Orcasite.Repo
 alias Orcasite.Radio.Feed
 
 feed = %Feed{
-  location_point: Geo.WKT.decode!("SRID=4326;POINT(47.86497296593844 -122.33393605795372)"),
+  location_point: Geo.WKT.decode!("SRID=4326;POINT(-122.33393605795372 47.86497296593844)"),
   name: "Sunset Bay",
   node_name: "rpi_sunset_bay",
   slug: "sunset-bay"
