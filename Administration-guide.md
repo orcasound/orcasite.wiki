@@ -2,6 +2,16 @@
 
 Orcasite is deployed (as of late 2018) via the Heroku Git (use heroku CLI = command line interface). Each Heroku app (for live, beta, and dev.orcasound.net) has a distinct Postgres database and host URL.
 
+The databases have an evolving number of tables. As of September 2023 they include:
+
+1. **feeds** - one live feed for each hydrophone location
+2. **detections** - a new detection is created when a human listener indicates they hear something interesting
+3. **candidates** - a new candidate is defined when a new detection occurs more than 3 min after a previous candidate’s last detection
+4. **users** - users are initially network admins and moderators, but may have other roles (e.g. hydrophone host organization)
+5. **subscribers** - entities who would like to subscribe to some type of notification
+6. **subscriptions** - 
+7. **notifications** - 
+
 ## How-to: add a node (in a live network)
 
 ### Overview
