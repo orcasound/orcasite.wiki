@@ -8,9 +8,9 @@ The databases have an evolving number of tables. As of September 2023 they inclu
 2. **detections** - a new detection is created when a human listener indicates they hear something interesting
 3. **candidates** - a new candidate is defined when a new detection occurs more than 3 min after a previous candidate’s last detection
 4. **users** - users are initially network admins and moderators, but may have other roles (e.g. hydrophone host organization)
-5. **subscribers** - entities who would like to subscribe to some type of notification
-6. **subscriptions** - 
-7. **notifications** - 
+5. **subscribers** - are entities who would like to subscribe to some type of notification
+6. **subscriptions** - options for subscribers include emails upon 2 types of events: new human detection, and/or candidate confirmed by a moderator
+7. **notifications** - communication events with subscribers via subscriptions
 
 ## How-to: add a node (in a live network)
 
