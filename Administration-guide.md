@@ -87,7 +87,7 @@ The translated latitudes and longitudes for each feed/node are:
 Lat/Lon pairs for new nodes to be added to the dynamic map in v3 of the live-listening app:
 * 48.591294 -123.058779 | North San Juan Channel | rpi_north_sjc
 * 47.34922, -122.32512 | MaST Center | rpi_mast_center
-* | Point Robinson | rpi_point_robinson
+* 47.388383, -122.37267 | Point Robinson | rpi_point_robinson
 
 
 ### Adding a new feed manually
