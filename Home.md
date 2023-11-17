@@ -33,9 +33,9 @@ Welcome to the orcasite wiki!
 
 ## 2021: development of v3
 
-A concerted effort in 2021 included a new architecture for Orcasound, a transition to the Next.js framework, transfer of content from Wordpress site to static generation of content, and a suite of new features and APIs.
+A concerted effort in 2021 included a new architecture for the Orcasound web app along with a suite of new features and APIs. Start of a new Orcasound.net, including start of orcahome Github repo and a Next.js framework, transfer of content from Wordpress site to a static generator.
 
-## 2022: beta launch of v3, + transition from versions to agile enhancement via individual features
+## 2022: beta launch of v3
 
 * 4/22/22 update (lead dev Paul on Slack): 
 
@@ -43,9 +43,15 @@ The current [live site](https://live.orcasound.net) is in the v2-ui branch. The 
 
 For v3, I'm planning on completely separating the frontend and backend, so I won't be using the assets folder anymore. Instead I made a folder called /ui where the new Next.js project is (link [here](https://github.com/orcasound/orcasite/tree/master/ui)). Eventually I want to move everything around and just have two top level folders when you open the repo: /ui and /api. I think that will help people hop in a lot more easily, without being scared away by the backend code.
 
+## 2023: public launch of Orcasound v3 (Nov, 2023)
+
+Version 3 soft-launched via [live.orcasound.net](https://live.orcasound.net) at the end of October, then launched publicly in mid-November, 2023. Key new features include: dynamic map (using leaflet); new reporting/annotation interface (with `whale` vs `vessel` vs `other` categories); [public view of report list](https://live.orcasound.net/reports), including 30+ second clips for playback; [administrative UI](https://live.orcasound.net/admin) leveraging the [Ash framework](https://ash-hq.org/); and a [GraphQL playground](https://live.orcasound.net/graphiql).
+
 # Google Summer of Code student contributions
 
 * [Dhananjay Purohit: Improved architecture and added features](https://github.com/orcasound/orcasite/wiki/Improve-site-architecture-and-add-features-(GSoC-2021))
 * [Isabella Macchiavello: static content generation](https://github.com/orcasound/orcasite/wiki/Building-Orcasound-Content-Site-for-GSoC-2021)
 
 # Architectural and framework strategy (Paul Cretu, lead)
+
+See this [discussion topic for Paul's view into Orcasound architecture -- past and future](https://github.com/orgs/orcasound/projects/4?pane=issue&itemId=9710102) -- and please share your thoughts!
