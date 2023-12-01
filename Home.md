@@ -45,7 +45,7 @@ For v3, I'm planning on completely separating the frontend and backend, so I won
 
 ## 2023: public launch of Orcasound v3 (Nov, 2023)
 
-Version 3 soft-launched via [live.orcasound.net](https://live.orcasound.net) at the end of October, then launched publicly in mid-November, 2023. Key new features include: dynamic map (using leaflet); new reporting/annotation interface (with `whale` vs `vessel` vs `other` categories); [public view of report list](https://live.orcasound.net/reports), including 30+ second clips for playback; [administrative UI](https://live.orcasound.net/admin) leveraging the [Ash framework](https://ash-hq.org/); and a [GraphQL playground](https://live.orcasound.net/graphiql).
+Version 3 soft-launched via [live.orcasound.net](https://live.orcasound.net) at the end of October, then launched publicly in mid-November, 2023. Key new features include: dynamic map (using leaflet); new reporting/annotation interface (with `whale` vs `vessel` vs `other` categories); [public view of report list](https://live.orcasound.net/reports), including 30+ second clips for playback; [administrative UI](https://live.orcasound.net/admin) leveraging the [Ash framework](https://ash-hq.org/); and a [GraphiQL playground](https://live.orcasound.net/graphiql) (pronounced "Graphical" per [GraphiQL home](https://github.com/graphql/graphiql).
 
 # Google Summer of Code student contributions
 
