@@ -12,6 +12,82 @@ The databases have an evolving number of tables. As of September 2023 they inclu
 6. **subscriptions** - options for subscribers include emails upon 2 types of events: new human detection, and/or candidate confirmed by a moderator
 7. **notifications** - communication events with subscribers via subscriptions
 
+## How-to: play in the "Graphical" playground!
+
+As of `orcasite` UI version 3, a GraphiQL playground has been implemented at [](). (Thanks, Skander!)
+
+** The playground in v3 **
+
+<img width="983" alt="Screenshot 2023-12-01 at 3 53 23 PM" src="https://github.com/orcasound/orcasite/assets/14044595/594aee8a-315d-4020-b5b6-34a1ceeeab48">
+
+** Example data Schema view **
+
+![graphiql-schema](https://github.com/orcasound/orcasite/assets/14044595/8df57699-2096-4b04-90fb-0a4993532492)
+
+Here are some handy links for learning more, and then some example queries:
+
+* [GraphiQL on Github](https://github.com/graphql/graphiql) (pronounced "Graphical", i.e. /ˈɡrafək(ə)l/ )
+* [GraphiQL tutorial](https://docs.sciencelogic.com/latest/Content/Web_Content_Dev_and_Integration/GraphQL_API/graphiql_browser.htm) by ScienceLogic
+* [GraphiQL intro](https://hasura.io/learn/graphql/intro-graphql/graphql-queries/) by Hasura.io
+* (Where expression syntax](https://hasura.io/docs/latest/api-reference/graphql-api/query/#whereexp) from Hasura.io
+
+
+### Example GraphiQL queries
+
+#### View production feeds
+
+```
+query {
+  feeds {
+    name
+    slug
+  }
+}
+```
+
+#### Count current candidates
+
+```
+query {
+  candidates {
+    count
+  }
+}
+```
+Returns `3989` on 12/1/2023
+
+#### Count current detections
+
+```
+query {
+  detections {
+    count
+  }
+}
+```
+Returns `7062` on 12/1/2023
+
+#### Show 5 most-recent detections in the WHALE category
+
+```
+{
+  detections (limit: 5, filter: {category: {eq: WHALE}} ) {
+    results {
+      timestamp
+      description
+      feed {
+        slug
+      }
+    }
+  } 
+}
+```
+
+Returns this on 12/1/2023 at 16:00 Pacific:
+
+
+
+
 ## How-to: add a node (in a live network)
 
 ### Overview
