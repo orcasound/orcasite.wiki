@@ -28,9 +28,6 @@ Here are some handy links for learning more, and then some example queries:
 
 * [GraphiQL on Github](https://github.com/graphql/graphiql) (pronounced "Graphical", i.e. /ˈɡrafək(ə)l/ )
 * [GraphiQL tutorial](https://docs.sciencelogic.com/latest/Content/Web_Content_Dev_and_Integration/GraphQL_API/graphiql_browser.htm) by ScienceLogic
-* [GraphiQL intro](https://hasura.io/learn/graphql/intro-graphql/graphql-queries/) by Hasura.io
-* (Where expression syntax](https://hasura.io/docs/latest/api-reference/graphql-api/query/#whereexp) from Hasura.io
-
 
 ### Example GraphiQL queries
 
