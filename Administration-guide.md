@@ -14,7 +14,7 @@ The databases have an evolving number of tables. As of September 2023 they inclu
 
 ## How-to: play in the "Graphical" playground!
 
-As of `orcasite` UI version 3, a GraphiQL playground has been implemented at [](). (Thanks, Skander!)
+As of `orcasite` UI version 3, a GraphiQL playground has been implemented at [live.orcasound.net/graphiql](https://live.orcasound.net/graphiql). (Thanks, Skander!) Below are a couple screenshots of the playground and current data schemes, as well as some sample queries.
 
 ** The playground in v3 **
 
@@ -51,7 +51,7 @@ query {
   }
 }
 ```
-Returns `3989` on 12/1/2023
+Returns `3989` on 12/1/2023; `4373` on 2/10/24.
 
 #### Count current detections
 
@@ -62,7 +62,7 @@ query {
   }
 }
 ```
-Returns `7062` on 12/1/2023
+Returns `7062` on 12/1/2023; `7655` on 2/10/24.
 
 #### Show 5 most-recent detections in the WHALE category
 
@@ -80,7 +80,10 @@ Returns `7062` on 12/1/2023
 }
 ```
 
-Returns this on 12/1/2023 at 16:00 Pacific:
+Returns this on 2/10/24 at 00:30 Pacific:
+
+<img width="586" alt="Screenshot 2024-02-10 at 12 30 57 AM" src="https://github.com/orcasound/orcasite/assets/14044595/e1097d3b-aafa-4641-9eef-4fa52049cd98">
+
 
 
 
