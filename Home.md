@@ -11,13 +11,17 @@ Welcome to the orcasite wiki!
 ## 2017: Kickstarter
 
 * Raised ~$20k
-* Goal: an open source live-streaming solution and community science project that would scale to conserve orcas 
+* Goal: an open source live-streaming solution and community science project that would scale to conserve orcas
+
+<img src="https://github.com/orcasound/orcasite/assets/14044595/c3a4bb3e-561e-46f8-8a7a-181a373ea822" width="300">
 
 ## 2018: development of an Elixir/Phoenix web app (v1)
 
 * Design for mobile only (contributed by Erin in a hackathon)
 * Development led by Skander Mzali and Paul Cretu
 * Initiation of companion [orcanode repo](https://github.com/orcasound/orcanode) and strategic decision to optimize playback via ffmpeg-generated HLS segments for lossy streaming and FLAC for a lossless archive (reserving right to later/also explore DASH, and eventually FLAC in DASH)
+
+<img width="600" alt="Screenshot 2024-02-13 at 2 35 58 PM" src="https://github.com/orcasound/orcasite/assets/14044595/ea099da8-d401-4c44-9b7a-a78b5aba77a0">
 
 ## 2019: improved design for desktop web app (v2)
 
