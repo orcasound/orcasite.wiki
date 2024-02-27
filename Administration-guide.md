@@ -86,8 +86,6 @@ Returns this on 2/10/24 at 00:30 Pacific:
 
 
 
-
-
 ## How-to: add a node (in a live network)
 
 ### Overview
@@ -202,6 +200,24 @@ Repo.insert!(feed)
 We're done! The new feed should show up in the database and on the site. Don't forget to update S3 bucket with the HTML content and images, and of course, make sure the node is streaming to the `streaming-orcasound-net` bucket.
 
 ## How-to: send an email to subscribers (as of 2023, post-MailChimp)
+
+1. Review reports from Orcasound listeners (while authenticated as a moderator)
+2. Listen to the candidate event until you are 100% sure the listener heard a whale.
+3. select the NOTIFY SUBSCRIBERS button (in gray on right side of the screenshot below), if all these conditions are met:
+  a. the signal to noise ratio is currently good enough for an exciting and compelling live-listening session;
+  b. you believe that the animal/group is likely to continue for at least 5-10 more minutes (e.g. the signals are not rapidly fading out)
+  c. you expect noise levels to not increase rapidly during the event(e.g. you've checked for approaching vessels via [vesseltraffic.com](https://vesseltraffic.com)
+
+<img width="1464" alt="Screenshot 2024-02-27 at 1 15 54 PM" src="https://github.com/orcasound/orcasite/assets/14044595/4643a6f4-a450-4b48-bf45-08fe4d3b6b0c">
+
+3. In the modal, add some text that will customize the top header within the email template. For example, type `Southern Resident Killer Whale are currently being heard near the Sunset Bay hydrophones in north Puget Sound (between Edmonds and Mukilteo)!` and you'll get this type of result:
+
+<img width="394" alt="Screenshot 2024-02-27 at 2 10 56 PM" src="https://github.com/orcasound/orcasite/assets/14044595/8a3c3130-9c5a-49bd-ac90-76ba2be60f84">
+
+4. Select the `SUBMIT` button.
+5. If you want to cancel the sending of your notification at any point in the throttled process, select the `CANCEL` button.
+
+**Associated resources:**
 
 [Current template](https://live.orcasound.net/reports/cand_02vob8r29dofbrF316sCfg) (Feb 2024)
 
