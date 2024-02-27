@@ -201,7 +201,7 @@ We're done! The new feed should show up in the database and on the site. Don't f
 
 ## How-to: send an email to subscribers (as of 2023, post-MailChimp)
 
-1. Review reports from Orcasound listeners (while authenticated as a moderator)
+1. Review [reports from Orcasound listeners](https://live.orcasound.net/reports) (while authenticated and approved as a moderator)
 2. Listen to the candidate event until you are 100% sure the listener heard a whale.
 3. select the NOTIFY SUBSCRIBERS button (in gray on right side of the screenshot below), if all these conditions are met:
 <ol type="a">
