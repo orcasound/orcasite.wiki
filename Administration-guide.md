@@ -207,7 +207,7 @@ We're done! The new feed should show up in the database and on the site. Don't f
 <ol type="a">
   <li>the signal to noise ratio is currently good enough for an exciting and compelling live-listening session;</li>
   <li>you believe that the animal/group is likely to continue for at least 5-10 more minutes (e.g. the signals are not rapidly fading out); and, </li>
-  <li>you expect noise levels to not increase rapidly during the event(e.g. you've checked for approaching vessels via [vesseltraffic.com](https://vesseltraffic.com)</li>
+  <li>you expect noise levels to not increase rapidly during the event(e.g. you've checked for approaching vessels via <a href="https://vesseltraffic.com">vesseltraffic.com</a></li>
 </ol>
 
 <img width="1464" alt="Screenshot 2024-02-27 at 1 15 54 PM" src="https://github.com/orcasound/orcasite/assets/14044595/4643a6f4-a450-4b48-bf45-08fe4d3b6b0c">
