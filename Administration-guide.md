@@ -203,6 +203,8 @@ We're done! The new feed should show up in the database and on the site. Don't f
 
 ## How-to: send an email to subscribers (as of 2023, post-MailChimp)
 
+[Current template](https://live.orcasound.net/reports/cand_02vob8r29dofbrF316sCfg) (Feb 2024)
+
 One mjml editor: ([https://mjml.io/try-it-live](https://mjml.io/try-it-live)) and some other options as well (desktop app, vs code extension).
 
 Another mjml wysiwyg editor: [https://grapesjs.com/demo-mjml.html](https://grapesjs.com/demo-mjml.html)
