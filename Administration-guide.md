@@ -117,52 +117,145 @@ So, as an example, to add a new node at Sunset Bay (between Mukilteo and Edmonds
 * `location_point` = 010100000073f757355f955ec09b50246fb7ee4740 (based entering the Well Known Text = WKT `POINT(-122.33393605795372 47.86497296593844)` into this [handy WKB-point converter site](https://rodic.fr/blog/online-conversion-between-geometric-formats/)
 
 ### Current feed table values
-***Last update 3/17/2023*** (via this [Heroku Postgres data clip](https://data.heroku.com/dataclips/xtppiypnmhhqaukwvoxlwxvmahfq))
+***Last update 8/13/24 live nodes*** (via the ["View production feeds" Graphiql query executed at live.orcasound.net/graphiql](https://github.com/orcasound/orcasite/wiki/Administration-guide#example-graphiql-queries))
 
 ```
-1
-Orcasound Lab (Haro Strait)
-rpi_orcasound_lab
-orcasound-lab
-2018-10-04 18:00:25.226009
-2018-10-06 05:40:00.03497
-0101000020E61000000B410E4A98CD4740E57E87A240955EC0
-
-2
-Bush Point
-rpi_bush_point
-bush-point
-2018-10-10 22:59:52.629935
-2018-10-11 00:22:33.49018
-0101000020E61000003411363CBD1A48405A2A6F4738975EC0
-
-35
-Port Townsend
-rpi_port_townsend
-port-townsend
-2019-07-11 21:31:02
-2019-07-11 21:31:02
-0101000020E610000099D4D006601148404EB857E6ADB05EC0
-
-36
-Sunset Bay
-rpi_sunset_bay
-sunset-bay
-2022-10-07 18:51:17
-2022-10-07 18:51:17
-0101000020E61000009B50246FB7EE474073F757355F955EC0
+{
+  "data": {
+    "feeds": [
+      {
+        "location_point": {
+          "coordinates": [
+            -123.058779,
+            48.591294
+          ],
+          "crs": {
+            "properties": {
+              "name": "EPSG:4326"
+            },
+            "type": "name"
+          },
+          "type": "Point"
+        },
+        "name": "North San Juan Channel",
+        "slug": "north-sjc"
+      },
+      {
+        "location_point": {
+          "coordinates": [
+            -122.6040035,
+            48.0336664
+          ],
+          "crs": {
+            "properties": {
+              "name": "EPSG:4326"
+            },
+            "type": "name"
+          },
+          "type": "Point"
+        },
+        "name": "Bush Point",
+        "slug": "bush-point"
+      },
+      {
+        "location_point": {
+          "coordinates": [
+            -122.33393605795372,
+            47.86497296593844
+          ],
+          "crs": {
+            "properties": {
+              "name": "EPSG:4326"
+            },
+            "type": "name"
+          },
+          "type": "Point"
+        },
+        "name": "Beach Camp at Sunset Bay",
+        "slug": "sunset-bay"
+      },
+      {
+        "location_point": {
+          "coordinates": [
+            -123.1735774,
+            48.5583362
+          ],
+          "crs": {
+            "properties": {
+              "name": "EPSG:4326"
+            },
+            "type": "name"
+          },
+          "type": "Point"
+        },
+        "name": "Orcasound Lab",
+        "slug": "orcasound-lab"
+      },
+      {
+        "location_point": {
+          "coordinates": [
+            -122.760614,
+            48.135743
+          ],
+          "crs": {
+            "properties": {
+              "name": "EPSG:4326"
+            },
+            "type": "name"
+          },
+          "type": "Point"
+        },
+        "name": "Port Townsend",
+        "slug": "port-townsend"
+      }
+    ]
+  }
+}
 ```
 
-The translated latitudes and longitudes for each feed/node are:
-* 47.606210 -122.332070 | Orcasound Lab
-* 48.208900 -122.362810 | Bush Point
-* 48.135743 -122.760614 | Port Townsend
-* 47.864973 -122.333936 | Sunset Bay
+***Last update 8/13/24 for beta nodes*** (via the ["View production feeds" Graphiql query executed at beta.orcasound.net/graphiql](https://github.com/orcasound/orcasite/wiki/Administration-guide#example-graphiql-queries))
 
-Lat/Lon pairs for new nodes to be added to the dynamic map in v3 of the live-listening app:
-* 48.591294 -123.058779 | North San Juan Channel | rpi_north_sjc
-* 47.34922, -122.32512 | MaST Center | rpi_mast_center
-* 47.388383, -122.37267 | Point Robinson | rpi_point_robinson
+```
+ "data": {
+    "feeds": [
+      {
+        "location_point": {
+          "coordinates": [
+            -122.37267,
+            47.388383
+          ],
+          "crs": {
+            "properties": {
+              "name": "EPSG:4326"
+            },
+            "type": "name"
+          },
+          "type": "Point"
+        },
+        "name": "Point Robinson",
+        "slug": "point-robinson"
+      },
+      {
+        "location_point": {
+          "coordinates": [
+            -122.32512,
+            47.34922
+          ],
+          "crs": {
+            "properties": {
+              "name": "EPSG:4326"
+            },
+            "type": "name"
+          },
+          "type": "Point"
+        },
+        "name": "MaST Center Aquarium",
+        "slug": "mast-center"
+      }
+    ]
+  }
+}
+```
 
 
 ### Adding a new feed manually
