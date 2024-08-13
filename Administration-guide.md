@@ -38,6 +38,7 @@ query {
   feeds {
     name
     slug
+    location_point
   }
 }
 ```
