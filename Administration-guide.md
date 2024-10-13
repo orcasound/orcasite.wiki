@@ -298,9 +298,12 @@ We're done! The new feed should show up in the database and on the site. Don't f
 1. Review [reports from Orcasound listeners](https://live.orcasound.net/reports) (while authenticated and approved as a moderator)
 2. Listen to the candidate event until you are 100% sure the listener heard a whale.
 3. Select the NOTIFY SUBSCRIBERS button (in gray on right side of the screenshot below), if all these conditions are met:
+
     3a. the signal to noise ratio is currently good enough for an exciting and compelling live-listening session;
-    3b. you believe that the animal/group is likely to continue for at least 5-10 more minutes (e.g. the signals are not rapidly fading out); and,
-    3c. you expect noise levels to not increase rapidly during the event(e.g. you've checked for approaching vessels via <a href="https://vesseltraffic.com">vesseltraffic.com</a>
+
+    3b. you believe that the acoustic event is likely to continue for at least 5-10 more minutes (e.g. the signals are not rapidly fading out); and,
+
+    3c. you expect noise levels to not increase rapidly during the event (e.g. you've checked for approaching vessels via <a href="https://vesseltraffic.com">vesseltraffic.com</a>
 
 <img width="1464" alt="Screenshot 2024-02-27 at 1 15 54 PM" src="https://github.com/orcasound/orcasite/assets/14044595/4643a6f4-a450-4b48-bf45-08fe4d3b6b0c">
 
