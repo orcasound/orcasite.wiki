@@ -297,21 +297,20 @@ We're done! The new feed should show up in the database and on the site. Don't f
 
 1. Review [reports from Orcasound listeners](https://live.orcasound.net/reports) (while authenticated and approved as a moderator)
 2. Listen to the candidate event until you are 100% sure the listener heard a whale.
-3. select the NOTIFY SUBSCRIBERS button (in gray on right side of the screenshot below), if all these conditions are met:
-<ol type="a">
-  <li>the signal to noise ratio is currently good enough for an exciting and compelling live-listening session;</li>
-  <li>you believe that the animal/group is likely to continue for at least 5-10 more minutes (e.g. the signals are not rapidly fading out); and, </li>
-  <li>you expect noise levels to not increase rapidly during the event(e.g. you've checked for approaching vessels via <a href="https://vesseltraffic.com">vesseltraffic.com</a></li>
-</ol>
+3. Select the NOTIFY SUBSCRIBERS button (in gray on right side of the screenshot below), if all these conditions are met:
+    3a. the signal to noise ratio is currently good enough for an exciting and compelling live-listening session;
+    3b. you believe that the animal/group is likely to continue for at least 5-10 more minutes (e.g. the signals are not rapidly fading out); and,
+    3c. you expect noise levels to not increase rapidly during the event(e.g. you've checked for approaching vessels via <a href="https://vesseltraffic.com">vesseltraffic.com</a>
 
 <img width="1464" alt="Screenshot 2024-02-27 at 1 15 54 PM" src="https://github.com/orcasound/orcasite/assets/14044595/4643a6f4-a450-4b48-bf45-08fe4d3b6b0c">
 
-3. In the modal, add some text that will customize the top header within the email template. For example, type `Southern Resident Killer Whale are currently being heard near the Sunset Bay hydrophones in north Puget Sound (between Edmonds and Mukilteo)!` and you'll get this type of result:
+4. In the modal, add some text that will customize the top header within the email template. For example, type `Southern Resident Killer Whales are currently being heard near the Sunset Bay hydrophones in north Puget Sound (between Edmonds and Mukilteo)!` and you'll get this type of result:
 
 <img width="394" alt="Screenshot 2024-02-27 at 2 10 56 PM" src="https://github.com/orcasound/orcasite/assets/14044595/8a3c3130-9c5a-49bd-ac90-76ba2be60f84">
 
-4. Select the `SUBMIT` button.
-5. If you want to cancel the sending of your notification at any point in the throttled process, select the `CANCEL` button.
+5. Select the `SUBMIT` button.
+6. If you want to cancel the sending of your notification, select the `CANCEL` button.
+7. If you so desire, watch the progress of your notification sending process. It is throttled to 14 sends/s to stay below AWS SES low-cost threshold, so for a list of ~4000 subscribers it will take about 5 minutes.
 
 **Associated resources:**
 
