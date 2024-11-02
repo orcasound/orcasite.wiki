@@ -87,15 +87,15 @@ Returns this on 2/10/24 at 00:30 Pacific:
 
 ### Use your queries elsewhere
 
-After testing your queries in the playground, you may want to GET information from Orcasound's API programmatically (e.g. using [pyCurl](http://pycurl.io/)) or in another app like [Postman.com](https://web.postman.co/) ... 
+After testing your queries in the playground, you may want to access information from Orcasound's databases programmatically (e.g. using CuRL or [pyCurl](http://pycurl.io/)), or in another app like [Postman.com](https://web.postman.co/) ... 
 
-Here's syntax that worked for the Orcasound GraphiQL API (as of 11/1/2024) in a Postman GET query:
+Here's syntax that worked for the Orcasound GraphiQL API (as of 11/1/2024) in a Postman POST query:
 
-``
+POST `https://live.orcasound.net/graphql`
 
 As a (related aside): here's syntax that worked for the [OrcaHello API](https://aifororcasdetections.azurewebsites.net/swagger/index.html) (as of 11/1/2024) in a Postman GET query:
 
-`https://aifororcasdetections.azurewebsites.net/api/detections`
+GET `https://aifororcasdetections.azurewebsites.net/api/detections`
 
 
 ## How-to: add a node (in a live network)
