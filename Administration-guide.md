@@ -85,6 +85,13 @@ Returns this on 2/10/24 at 00:30 Pacific:
 
 <img width="586" alt="Screenshot 2024-02-10 at 12 30 57 AM" src="https://github.com/orcasound/orcasite/assets/14044595/e1097d3b-aafa-4641-9eef-4fa52049cd98">
 
+### Use your queries elsewhere
+
+After testing your queries in the playground, you may want to GET information from Orcasound's API programmatically (e.g. using [pyCurl](http://pycurl.io/)) or in another app like [Postman.com](https://web.postman.co/) ... 
+
+Here's syntax that worked (as of 11/1/2024) in a Postman GET query:
+
+`https://aifororcasdetections.azurewebsites.net/api/detections`
 
 
 ## How-to: add a node (in a live network)
