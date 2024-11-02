@@ -87,15 +87,25 @@ Returns this on 2/10/24 at 00:30 Pacific:
 
 ### Use your queries elsewhere
 
-After testing your queries in the playground, you may want to access information from Orcasound's databases programmatically (e.g. using CuRL or [pyCurl](http://pycurl.io/)), or in another app like [Postman.com](https://web.postman.co/) ... 
+After testing your queries in the playground, you may want to access information from Orcasound's databases programmatically (e.g. using CuRL or [pyCurl](http://pycurl.io/)), or in another app like [Postman.com](https://web.postman.co/) . It may be helpful to peruse the Orcasound API documentation: [Swagger](https://live.orcasound.net/api/json/swaggerui) | [Redoc](https://live.orcasound.net/api/json/redoc) 
 
-Here's syntax that worked for the Orcasound GraphiQL API (as of 11/1/2024) in a Postman POST query:
+Here's syntax that worked for the Orcasound's API (as of 11/1/2024) in a Postman POST:
 
 POST `https://live.orcasound.net/graphql`
 
-As a (related aside): here's syntax that worked for the [OrcaHello API](https://aifororcasdetections.azurewebsites.net/swagger/index.html) (as of 11/1/2024) in a Postman GET query:
+And a `curl` query
+
+`curl -s https://live.orcasound.net/api/json/feeds`
+
+
+
+
+
+As a (related aside): here's syntax that worked for the [OrcaHello API](https://aifororcasdetections.azurewebsites.net/swagger/index.html) (as of 11/1/2024) in a Postman and `curl` GET query:
 
 GET `https://aifororcasdetections.azurewebsites.net/api/detections`
+
+`curl -X GET https://aifororcasdetections.azurewebsites.net/api/detections` 
 
 
 ## How-to: add a node (in a live network)
