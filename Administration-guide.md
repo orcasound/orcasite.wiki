@@ -89,6 +89,9 @@ Returns this on 2/10/24 at 00:30 Pacific:
 
 After testing your queries in the playground, you may want to GET information from Orcasound's API programmatically (e.g. using [pyCurl](http://pycurl.io/)) or in another app like [Postman.com](https://web.postman.co/) ... 
 
+Here's syntax that worked for the Orcasound GraphiQL API (as of 11/1/2024) in a Postman GET query:
+
+``
 
 As a (related aside): here's syntax that worked for the [OrcaHello API](https://aifororcasdetections.azurewebsites.net/swagger/index.html) (as of 11/1/2024) in a Postman GET query:
 
