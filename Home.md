@@ -49,7 +49,11 @@ A concerted effort in 2021 included a new architecture for the Orcasound web app
 
 ## 2023: public launch of Orcasound v3 (Nov, 2023)
 
-Version 3 soft-launched via [live.orcasound.net](https://live.orcasound.net) on November 1st, 2023, followed by a public launch in mid-November, 2023. Key new features include: dynamic map (using leaflet); new reporting/annotation interface (with `whale` vs `vessel` vs `other` categories); [public view of report list](https://live.orcasound.net/reports), including 30+ second clips for playback; [administrative UI](https://live.orcasound.net/admin) leveraging the [Ash framework](https://ash-hq.org/); and a [GraphiQL playground](https://live.orcasound.net/graphiql) (pronounced "Graphical" per [GraphiQL home](https://github.com/graphql/graphiql).
+Version 3 soft-launched via [live.orcasound.net](https://live.orcasound.net) on November 1st, 2023, followed by a public launch in mid-November, 2023. Key new features include: dynamic map (using leaflet); new reporting/annotation interface (with `whale` vs `vessel` vs `other` categories); [public view of report list](https://live.orcasound.net/reports), including 30+ second clips for playback; [administrative UI](https://live.orcasound.net/admin) leveraging the [Ash framework](https://ash-hq.org/); and a [GraphiQL playground](https://live.orcasound.net/graphiql) (pronounced "Graphical" per the [GraphiQL home page](https://github.com/graphql/graphiql)).
+
+## 2024: evolution of a moderator UI
+
+Building incrementally on v3, during 2024 Skander and Paul led development of backend infrastructure to set the stage for building community within the Orcasound web app. Adding user accounts was a first step to enabling listeners to "level up" to become annotators, moderators, or administrators. Adrian led a series of workshops that helped explore current and future Orcasound user personas, including community roles we are just beginning to define. Simultaneously, we designed and mocked up a suite of interfaces to support those personas including a [bouts page](https://live.orcasound.net/bouts) and a moderator UI with audio visualization (starting with a spectrogram) to enable demarcation of the start and end time of bouts.
 
 # Google Summer of Code student contributions
 
