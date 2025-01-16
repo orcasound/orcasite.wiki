@@ -87,7 +87,7 @@ Returns this on 2/10/24 at 00:30 Pacific:
 
 #### Seek a datetime range of feed segments
 
-From Skander to Adrian in Zulip on 1/15/2025:
+From Skander to Adrian in [Zulip post on 1/14/2025](https://orcasound.zulipchat.com/#narrow/channel/437030-general/topic/Orcasound.20Summit.202025/near/493696678):
 
 Here's an example of a query you can run to retrieve the audio data segments available for a particular hydrophone location (identified by its `feed slug` value) between a start datetime and an end datetime (specified within the GMT time zone).
 
