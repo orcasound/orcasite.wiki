@@ -85,6 +85,53 @@ Returns this on 2/10/24 at 00:30 Pacific:
 
 <img width="586" alt="Screenshot 2024-02-10 at 12 30 57 AM" src="https://github.com/orcasound/orcasite/assets/14044595/e1097d3b-aafa-4641-9eef-4fa52049cd98">
 
+#### Seek a datetime range of feed segments
+
+From Skander to Adrian in Zulip on 1/15/2025:
+
+Here's an example of a query you can run to retrieve the audio data segments available for a particular hydrophone location (identified by its `feed slug` value) between a start datetime and an end datetime (specified within the GMT time zone).
+
+```
+{
+  feedSegments(
+    filter: {
+      startTime: { greaterThanOrEqual: "2024-12-03T23:46:38.760957Z" }
+      endTime: { lessThanOrEqual: "2024-12-03T23:56:38.760957Z" }
+      feed: { slug: { eq: "orcasound-lab" } }
+    }
+    sort: { field: START_TIME, order: DESC }
+    limit: 5
+  ) {
+    results {
+      startTime
+      endTime
+      duration
+      bucket
+      bucketRegion
+      cloudfrontUrl
+      fileName
+      playlistM3u8Path
+      playlistPath
+      playlistTimestamp
+      segmentPath
+      feedId
+    }
+  }
+}
+```
+
+Timestamps are in UTC, and the feed slugs can be found with their own query:
+
+```
+{
+  feeds {
+    id
+    slug
+  }
+}
+```
+
+
 ### Use your queries elsewhere
 
 After testing your queries in the playground, you may want to access information from Orcasound's databases programmatically (e.g. using CuRL or [pyCurl](http://pycurl.io/)), or in another app like [Postman.com](https://web.postman.co/) . It may be helpful to peruse the Orcasound API documentation: [Swagger](https://live.orcasound.net/api/json/swaggerui) | [Redoc](https://live.orcasound.net/api/json/redoc) 
