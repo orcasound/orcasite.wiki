@@ -66,3 +66,5 @@ Open another terminal session and run these commands to start Next.js:
 ```
 
 Once everything finishes starting up, you'll be able to access the UI at [`http://localhost:3000`](http://localhost:3000).
+
+Now follow the rest of the instructions starting at [Database Seeding](https://github.com/orcasound/orcasite/blob/main/README.md#database-seeding).
