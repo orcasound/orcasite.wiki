@@ -1,5 +1,7 @@
 # Set up directly on machine
 
+The recommended development option is to use [VS Code with dev containers](https://github.com/orcasound/orcasite/blob/main/README.md#using-vs-code).
+
 If Docker doesn't suit your needs, you can follow these instructions to get everything running directly on your machine.
 
 ## Language
