@@ -32,3 +32,35 @@ brew install postgis
 
 To install postgis on Windows, run Stack Builder after installing postgres, and select
 PostGIS under Spatial Extensions.
+
+# Getting everything running
+
+Once you have your environment setup via one of the options above, you can start the project. You'll need to run both the Phoenix server and the Next.js server.
+
+## Server
+
+In a new terminal session, from the root directory:
+
+```shell
+> cd server/
+> mix deps.get
+> mix ecto.setup
+> iex -S mix phx.server
+```
+
+> **Note**
+> For future runs, you can skip running the `mix` commands and just start the server with `iex -S mix phx.server`
+
+The server should soon be available at [`http://localhost:4000`](http://localhost:4000).
+
+## UI
+
+Open another terminal session and run these commands to start Next.js:
+
+```shell
+> cd ui/
+> npm i
+> npm run dev
+```
+
+Once everything finishes starting up, you'll be able to access the UI at [`http://localhost:3000`](http://localhost:3000).
