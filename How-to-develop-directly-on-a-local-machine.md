@@ -33,14 +33,12 @@ You can pass in custom values using env variables. Full details can be found in 
 
 Orcasite uses [PostGIS](http://postgis.net/) for location data inside of Postgres.
 
-To install PostGIS on MacOS, run
+To install PostGIS:
 
-```shell
-brew install postgis
-```
-
-To install PostGIS on Windows, run Stack Builder after installing postgres, and select
-PostGIS under Spatial Extensions.
+| Platform | Installation Steps |
+|----------|--------------------|
+| **MacOS** | `brew install postgis` |
+| **Windows** | Use **Stack Builder** after installing PostgreSQL, then select **PostGIS** under Spatial Extensions |
 
 # Getting everything running
 
