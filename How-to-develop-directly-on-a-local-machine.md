@@ -10,9 +10,12 @@ You will need to install Erlang, Elixir, and Node.js. You can use a tool like [`
 
 Language-level dependencies can be found under `.tool-versions`.
 
-To install Erland and Elixir on MacOS, you can use `brew install elixir`.
+To install Erland and Elixir:
 
-To install Erlang and Elixir on Windows, you can use `choco install elixir`.
+| Platform | Installation Command |
+|----------|----------------------|
+| MacOS    | `brew install elixir` |
+| Windows  | `choco install elixir` |
 
 ## Database
 
