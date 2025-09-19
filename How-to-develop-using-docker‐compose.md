@@ -1,5 +1,7 @@
 # Using docker-compose directly
 
+The recommended development option is to use [VS Code with dev containers](https://github.com/orcasound/orcasite/blob/main/README.md#using-vs-code).
+
 If you prefer not to use VS Code dev containers, the easiest way to develop in docker is by starting up docker-compose manually (using the dev compose file):
 
 ```shell
