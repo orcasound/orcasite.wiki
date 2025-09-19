@@ -21,7 +21,7 @@ Once you have the services started, you can start a session inside the `web` con
 docker-compose exec web bash
 ```
 
-From here you can run the [commands below](#getting-everything-running) to get everything started.
+From here you can follow the instructions at [Getting Everything Running](https://github.com/orcasound/orcasite/blob/main/README.md#getting-everything-running) to get everything started.
 
 > **Note**
 > The `docker-compose` setup uses bind mounting for the source files, which means if you edit the source on your host file system, the changes will get picked up and live reloaded in your browser.
