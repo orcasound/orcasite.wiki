@@ -26,13 +26,15 @@ port: 5432
 
 You can pass in custom values using env variables. Full details can be found in [`dev.exs`](config/dev.exs).
 
-Orcasite uses [PostGIS](http://postgis.net/) for location data inside of Postgres. To install on MacOS, run
+Orcasite uses [PostGIS](http://postgis.net/) for location data inside of Postgres.
+
+To install PostGIS on MacOS, run
 
 ```shell
 brew install postgis
 ```
 
-To install postgis on Windows, run Stack Builder after installing postgres, and select
+To install PostGIS on Windows, run Stack Builder after installing postgres, and select
 PostGIS under Spatial Extensions.
 
 # Getting everything running
