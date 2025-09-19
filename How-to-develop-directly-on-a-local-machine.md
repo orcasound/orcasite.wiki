@@ -1,8 +1,8 @@
-#### Set up directly on machine
+# Set up directly on machine
 
 If Docker doesn't suit your needs, you can follow these instructions to get everything running directly on your machine.
 
-##### Language
+## Language
 
 You will need to install Erlang, Elixir, and Node.js. You can use a tool like [`asdf`](https://github.com/asdf-vm/asdf) to manage your language dependencies.
 
@@ -10,7 +10,7 @@ Language-level dependencies can be found under `.tool-versions`.
 
 To install Erlang and Elixir on Windows, you can use `choco install elixir`.
 
-##### Database
+## Database
 
 You will need to install Postgres and set up the `postgres` user with a password. The default connection details are:
 
