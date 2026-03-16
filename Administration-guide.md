@@ -144,16 +144,19 @@ And a `curl` query
 
 `curl -s https://live.orcasound.net/api/json/feeds`
 
-
-
-
-
 As a (related aside): here's syntax that worked for the [OrcaHello API](https://aifororcasdetections.azurewebsites.net/swagger/index.html) (as of 11/1/2024) in a Postman and `curl` GET query:
 
 GET `https://aifororcasdetections.azurewebsites.net/api/detections`
 
 `curl -X GET https://aifororcasdetections.azurewebsites.net/api/detections` 
 
+## How-to: create a bout for any date-time & location
+
+As of early 2026, non-authenticated users can construct a URL to view spectrograms pre-generated for a suite of detections listed via the new [reports page that aggregates human and machine detections](https://live.orcasound.net/reports). Here is an example of the URL formatting which could be adjusted by changing a node name and date-time stamp to be centered on a detection or candidate -- 
+
+`https://live.orcasound.net/bouts/new/orcasound-lab?time=2026-01-21T22:26:00Z`
+
+If there are no detections at the xyzt, 
 
 ## How-to: add a node (in a live network)
 
