@@ -21,7 +21,7 @@ To moderate, you must be authenticated to a moderator account. To authenticate, 
 
 Once authenticated, you're user interface will be a little different from that of an unauthenticated user. For example, a candidate detection page normally only allows a user to play back a recording associated with a report, or temporal group of reports (within 3 minutes of each other). But an authenticated user has 3 additional actions available (highlighted here in red boxes): create a bout, hide/show a comment, and issue a notification.
 
-<img width="400" alt="Screenshot of candidate page with authenticated user actions highlighted in 3 red boxes" src="https://github.com/user-attachments/assets/da179e21-6b20-4c67-9106-31c26850b321" />
+<img width="800" alt="Screenshot of candidate page with authenticated user actions highlighted in 3 red boxes" src="https://github.com/user-attachments/assets/da179e21-6b20-4c67-9106-31c26850b321" />
 
 See the guidance below for how to take each of these actions responsibly and efficiently...
 
@@ -72,13 +72,13 @@ In some cases (when different detection types have been reported), you'll need t
 
 Assuming the spectrograms have filled in successfully, zoom in until your view is about 1 minute wide. Select the play button to start listening. Use the time bar at the top with detection numbers to jump around in the detections, marking your first estimates of the start and end time using the `BOUT START` and `BOUT END` links below the spectrogram: 
 
-<img width="400" alt="Moderator bout creation UI" src="https://github.com/user-attachments/assets/51a327b3-ab46-454f-9065-e135f13951d1" />
+<img width="800" alt="Moderator bout creation UI" src="https://github.com/user-attachments/assets/51a327b3-ab46-454f-9065-e135f13951d1" />
 
 Before you put too much effort into being sure you've found the final start/end times, hit the `CREATE BOUT` button in the upper right. This will save your work. Now is also a good time to double-check that the type of bout is correct (biophony, geophony, or anthrophony in the drop-down menu just below the spectrogram on the right side.
 
 After creating the bout, the upper right button will change to `UPDATE BOUT` and you should select it intermittently to save your work:
 
-<img width="400" alt="Moderator bout update UI" src="https://github.com/user-attachments/assets/099a1a98-2951-413e-8397-78348a2e5dae" />
+<img width="800" alt="Moderator bout update UI" src="https://github.com/user-attachments/assets/099a1a98-2951-413e-8397-78348a2e5dae" />
 
 Continue using the time bar and `SKIP FORWARD/BACKWARD` buttons to listen and look for signals. Eventually, you should become confident you've found the start and end according to the standard criteria mentioned above. Be sure to listen for the required duration before your current start time and after your current stop time. Then scan visually backwards and forwards looking for signals in the spectrogram. 
 
