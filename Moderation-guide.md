@@ -27,7 +27,7 @@ See the guidance below for how to take each of these actions responsibly and eff
 
 # Moderation guide
 
-**Note: **This guide generally assumes you are moderating on a laptop of desktop computer with a relatively large screen. Some of these tasks are possible on a smaller screen, like a mobile phone, but bout definition should be done on a larger screen to ensure similar signal detection capabilities between moderators...
+**Note:** This guide generally assumes you are moderating on a laptop of desktop computer with a relatively large screen. Some of these tasks are possible on a smaller screen, like a mobile phone, but bout definition should be done on a larger screen to ensure similar signal detection capabilities between moderators...
 
 ## Hide a detection comment
 
