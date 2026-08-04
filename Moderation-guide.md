@@ -96,9 +96,9 @@ Add a short descriptive title by clicking on the default one. There are not yet 
 
 Once you've created a bout, a `TAGS` tab will appear in the lower left corner above the detection list. Try adding some tags by starting to type in the text field and you'll see previous tags appear. If you see that the tag you want to add exists, select it -- 
 
-<img width="710" height="654" alt="Screenshot 2026-08-04 at 6 01 38 PM" src="https://github.com/user-attachments/assets/3f567a34-1bd8-4080-8020-912da9be5c95" />
+<img width="300" alt="Screenshot 2026-08-04 at 6 01 38 PM" src="https://github.com/user-attachments/assets/3f567a34-1bd8-4080-8020-912da9be5c95" />
 
 -- if not, finish typing it (use hyphens in lieu of spaces) and select the "Add..." option: 
 
-<img width="672" height="478" alt="Screenshot 2026-08-04 at 6 01 50 PM" src="https://github.com/user-attachments/assets/842d6ae4-2ba4-4073-ae79-8faa79676797" />
+<img width="300" alt="Screenshot 2026-08-04 at 6 01 50 PM" src="https://github.com/user-attachments/assets/842d6ae4-2ba4-4073-ae79-8faa79676797" />
 
